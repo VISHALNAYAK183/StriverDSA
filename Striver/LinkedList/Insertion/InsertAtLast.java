@@ -33,18 +33,17 @@ public class InsertAtLast {
         return head;
     }
 
-   
     private static Node insertAtLast(Node head, int value) {
-        if(head==null){
-           return new Node(value);
+        if (head == null) {
+            return new Node(value);
         }
-        Node temp=head;
-       while(temp.next!=null){
-        temp=temp.next;
-       }
-       temp.next=new Node(value);
-       //temp.next=newNode;
-       return head;
+        Node temp = head;
+        while (temp.next != null) {
+            temp = temp.next;
+        }
+        temp.next = new Node(value);
+        // temp.next=newNode;
+        return head;
     }
 
     // Function to print Linked List
@@ -61,7 +60,7 @@ public class InsertAtLast {
 
     public static void main(String[] args) {
 
-        int[] arr = {2, 4, 5, 6};
+        int[] arr = { 2, 4, 5, 6 };
 
         Node head = convertArr2LL(arr);
 
